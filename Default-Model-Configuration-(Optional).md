@@ -14,9 +14,6 @@
         },
         "ct": {
         }
-    },
-    "WhoCanChangeModel": {
-        "all": ["*"]
     }
 }
 ```
@@ -33,32 +30,39 @@ Overwrite priority: steamid > perm flag > perm group > *
 
 ## `DefaultModels` configuration
 There are three section below it: `all`, `t` and `ct`, all of them are optional, if `t` and `ct` config conflicts with the `all` config, it will overwrite it.
+
+The model config have a priority, order: steamid > perm flag > perm group > *
 ### Content
-The key of each row is a Player Selector, and the value is the model index.
+The key of each row is a Player Selector, and the value is:
+```
+{
+    "index": "model index",
+    "force": true
+}
+```
+If `force` is set to true, then the selected player can't change their model, default is false
 
 example:
+In this example, the steamid "76561199XXXX" player will be force to have model4, other players will not be forced
 ```
 "all": {
-    "*": "model1"
-    "#permission/group": "model2"
-    "@permission/flag": "model3"
-    "76561199XXXX": "model4"
+    "*": {
+        "index": "model1"
+    }
+    "#permission/group": {
+        "index": "model2"
+    }
+    "@permission/flag": {
+        "index": "model3"
+    }
+    "76561199XXXX": {
+        "index": "model4",
+        "force": true
+    }
 },
 "t": {
-    "*": "model5" // overwrite "all" config, all players on T side default model will be "model5"
+    "*": {
+        "index": "model5"
+    } // overwrite the "*" config in "all"
 }
 ```
-
-## `WhoCanChangeModel` configuration
-it is a json array, the element in it is a player selector, the selected player can change their model
-`t` and `ct` configuration will overwrite `all` configuration
-- When it set to `["*"]`, plugin will allow all player to change their model, and this will be a "Default Model" feature
-- When it set to `[]`, all player can't change their model, and this will be a "Force Player Model" feature
-
-```
-"WhoCanChangeModel": {
-    "all": ["*"],
-    "ct": []
-}
-```
-In this example, CT side is not allowed to change model but T side can.
