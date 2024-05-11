@@ -1,4 +1,4 @@
-This page is for the configs in PlayerModelChanger.json. **(Except "Models" part)**
+This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](https://github.com/samyycX/CS2-PlayerModelChanger/wiki/Models-Configuration) part)**
 
 ## Basic Structure
 ```
