@@ -17,7 +17,7 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
   "DisableRandomModel": false, 
   "DisableAutoCheck": false,
   "AutoResyncCache": true,
-  "ModelsForBots": {
+  "ModelForBots": {
     "CT": "model_index",
     "T": "model_index"
   },
