@@ -30,9 +30,11 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
 See Models Configuration Wiki
 
 ### `MenuType`
-- Value: `"chat"` or `"centerhtml"`
+- Value: `"chat"` or `"centerhtml"` or `"interactive"`
 - Default: `"centerhtml"`
 - Decide the type of menu.
+> [!IMPORTANT]
+> `interactive` menu needs [WASDMenuAPI](https://github.com/Interesting-exe/WASDMenuAPI) installed
 
 ### `StorageType`
 - Value: `"sqlite"` or `"mysql"`
