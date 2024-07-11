@@ -21,7 +21,7 @@ This page is for the `Models` config in `PlayerModelChanger.json`.
 ## Configs
 ### `model_index`
 - Should be unique and as simple as possible.
-- The index of the model. More specifically, this is the id of the model which will be stored into datbase.
+- The index of the model. More specifically, this is the id of the model which will be stored into database.
 
 ### `name`
 - Optional.
