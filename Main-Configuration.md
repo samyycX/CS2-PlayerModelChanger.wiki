@@ -13,14 +13,15 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
   "MySQL_Password": "",
   "MySQL_Database": "",
   "MySQL_Table": "playermodelchanger",
-  "DisablePrecache": false,
-  "DisableRandomModel": false, 
-  "DisableAutoCheck": false,
-  "AutoResyncCache": true,
   "ModelForBots": {
     "CT": "model_index",
     "T": "model_index"
   },
+  "DisablePrecache": false,
+  "DisableRandomModel": false, 
+  "DisableAutoCheck": false,
+  "DisablePlayerSelection": false,
+  "AutoResyncCache": false,
   "ConfigVersion": 1
 }
 ```
@@ -47,13 +48,21 @@ See Models Configuration Wiki
 - Optional
 - `MySQL_IP`, `MySQL_Port`, `MySQL_User`, `MySQL_Password`, `MySQL_Database`, `MySQL_Table` must be filled if your `StorageType` is set to `mysql`. 
 
+### `ModelForBots`
+- Structure:
+  ```
+  "ModelForBots": {
+    "CT": "model_index", // for ct bots
+    "T": "model_index" // for t bots
+  }
+  ```
+- Set the models for bots. `model_index` is from `Models` configuration.
+
 ### `DisablePrecache`
 - Value: `true` or `false`
 - Default: `false`
 - If your plugin works good, don't change it.
-- Due to the precache problem, you may get a crash when changing the map. There is only a possible solution to fix this, which is set this config to `true` and use ResourcePrecacher plugin V1.0.4.
-> [!WARNING]
-> This is only a possible solution and V1.0.4 is deprecated. You may not get any help from the author.
+- This is used to solve a precache problem existed before, but it should have been solved in latest counterstrikesharp.
 
 ### `DisableRandomModel`
 - Value: `true` or `false`
@@ -66,6 +75,12 @@ See Models Configuration Wiki
 - Don't change it if you don't have any permission problem.
 - If you set this to `true`, there won't be a permission check before player respawn.
 
+### `DisablePlayerSelection`
+- Value: `true` or `false`
+- Default: `false`
+- Ccontrol whether player can change their model.
+- If it is set to `true`, commands `!md`, `!model`, `!models` will be disabled.
+
 ### `AutoResyncCache`
 - Value: `true` or `false`
 - Default: `false`
@@ -74,12 +89,3 @@ See Models Configuration Wiki
 > [!WARNING]
 > If you are using a remote database, there might be a severe lag.
 
-### `ModelForBots`
-- Structure:
-  ```
-  "ModelForBots": {
-    "CT": "model_index", // for ct bots
-    "T": "model_index" // for t bots
-  }
-  ```
-- Set the models for bots. `model_index` is from `Models` configuration.
