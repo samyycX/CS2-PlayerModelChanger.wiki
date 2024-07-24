@@ -17,6 +17,9 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
     "CT": "model_index",
     "T": "model_index"
   },
+  "ModelChangeCooldownSecond": 0,
+  "DisableInstantUpdate": false,
+  "DisableThirdPersonPreview": false,
   "DisablePrecache": false,
   "DisableRandomModel": false, 
   "DisableAutoCheck": false,
@@ -47,6 +50,24 @@ See Models Configuration Wiki
 ### MySQL Credentials
 - Optional
 - `MySQL_IP`, `MySQL_Port`, `MySQL_User`, `MySQL_Password`, `MySQL_Database`, `MySQL_Table` must be filled if your `StorageType` is set to `mysql`. 
+
+### `ModelChangeCooldownSecond`
+- Value Type: float
+- Default: `0`
+- Controls the cooldown time (unit: second) for changing models.
+
+### `DisableInstantUpdate`
+- Value: `true` or `false`
+- Default: `false`
+- If set to `true`, player have to wait for next respawn for the model change.
+> [!WARNING]
+> In most case, player will have a short immunity time after **instantly** changing model.
+
+### `DisableThirdPersonPreview`
+- Value: `true` or `false`
+- Default: `false`
+- If set to `true`, there will be no thirdperson preview after model change.
+- **NOTICE: thirdperson preview is available only if you enable instant update.**
 
 ### `ModelForBots`
 - Structure:
