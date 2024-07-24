@@ -18,7 +18,7 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
     "T": "model_index"
   },
   "ModelChangeCooldownSecond": 0,
-  "DisableInstantUpdate": false,
+  "DisableInstantChange": false,
   "DisableThirdPersonPreview": false,
   "DisablePrecache": false,
   "DisableRandomModel": false, 
@@ -56,7 +56,7 @@ See Models Configuration Wiki
 - Default: `0`
 - Controls the cooldown time (unit: second) for changing models.
 
-### `DisableInstantUpdate`
+### `DisableInstantChange`
 - Value: `true` or `false`
 - Default: `false`
 - If set to `true`, player have to wait for next respawn for the model change.
