@@ -25,6 +25,7 @@ there are 4 types of player selector:
 - `#permission/group` for all player in a permission group
 - `@permission/flag` for all player with a permission flag
 - `76561199XXXX` for a certain player with SteamID64
+
 Overwrite priority: steamid > perm flag > perm group > *
 
 
