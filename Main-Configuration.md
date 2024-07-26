@@ -18,8 +18,11 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
     "T": "model_index"
   },
   "ModelChangeCooldownSecond": 0,
+  "Inspection": {
+    "Enable": true,
+    "Mode": "rotation"
+  },
   "DisableInstantChange": false,
-  "DisableThirdPersonPreview": false,
   "DisablePrecache": false,
   "DisableRandomModel": false, 
   "DisableAutoCheck": false,
@@ -56,18 +59,20 @@ See Models Configuration Wiki
 - Default: `0`
 - Controls the cooldown time (unit: second) for changing models.
 
+### `Inspection`
+See example.
+Two configuration:
+- `Enable`: Control the inspection feature. Default: `true`
+- `Mode`: `"rotation"` or `"thirdperson"`. Default: `"rotation"`
+
+**NOTICE: Only works if instant change is enabled.**
+
 ### `DisableInstantChange`
 - Value: `true` or `false`
 - Default: `false`
 - If set to `true`, player have to wait for next respawn for the model change.
 > [!WARNING]
 > In most case, player will have a short immunity time after **instantly** changing model.
-
-### `DisableThirdPersonPreview`
-- Value: `true` or `false`
-- Default: `false`
-- If set to `true`, there will be no thirdperson preview after model change.
-- **NOTICE: thirdperson preview is available only if you enable instant update.**
 
 ### `ModelForBots`
 - Structure:
