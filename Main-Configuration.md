@@ -105,5 +105,5 @@ Two configuration:
 - If you set this to `true`, the cache will be synchronized from database automatically when player respawn.
 - Will be useful if you are using a external website or program to modify data in database.
 > [!WARNING]
-> If you are using a remote database, there might be a severe lag.
+> If you are using a remote database, there might be a severe lag. **Generally it's not recommended to use a remote database, you can use sqlite instead.**
 
