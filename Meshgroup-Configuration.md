@@ -71,11 +71,11 @@ Let's start with the `Headwear` configuration. **It represents a class of meshgr
 
 Then we move on to the `Ears` configuration, which is basically the same as the `Headwear` configuration, but it has a **`@radio`** label. This means that the player can only select **one** meshgroup in this subcategory, and **cannot select none**. It's usually designed for those 'on/off' meshgroups.
 
-The `Jacket` configuration replaces `@ratio` with **`@opratio`** which means "optional ratio", the only difference is that you **can select none**. It's usually designed for those meshgroups that conflict with each other (like clothes).
+The `Jacket` configuration replaces `@radio` with **`@opradio`** which means "optional radio", the only difference is that you **can select none**. It's usually designed for those meshgroups that conflict with each other (like clothes).
 
 The `Presets` configuration's sub-option is a list of meshgroup indexes because it has a **`@combination`** label. This means player can enable or disable multiple meshgroups at the same time. Generally it is a multiple choice. When player select it, all of the meshgroups in the list will be set to enabled, when player unselect it, all of these will be set to disabled.
 
-But if you add a `@ratio` label to it, Then you can only select one of these combinations of meshgroup. When player select it, all of the meshgroups in the list will be set to enabled, **and all of the rest will be set to disabled.** And player can't unselect it.
+But if you add a `@radio` label to it, Then you can only select one of these combinations of meshgroup. When player select it, all of the meshgroups in the list will be set to enabled, **and all of the rest will be set to disabled.** And player can't unselect it.
 
 ## A simple version
 If this is too difficult for you, you can also put all the options in a submenu, like in the example below. But please note that there are categories between meshgroups. If all meshgroups in a category are unchecked, it may cause part of the model to be invisible.
