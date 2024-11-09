@@ -12,7 +12,9 @@ This page is for the `Models` config in `PlayerModelChanger.json`.
 		"permissions": [],
 		"permissionsOr": [],
 		"disableleg": true,
-		"hideinmenu": true
+		"hideinmenu": true,
+                "fixedmeshgroups": {},
+                "meshgroups": {}
 	},
   }
 }
@@ -65,3 +67,7 @@ This page is for the `Models` config in `PlayerModelChanger.json`.
 - control the visibility of the model in the menu.
 > [!WARNING]
 > This config only controls the visibility. It doesn't really ban your player from using this model, which means if your player have it in some way, it won't be reset by the permission check.
+
+
+### `fixedmeshgroups` and `meshgroups`
+For the models with multiple meshgroup, see [Meshgroup Configuration](https://github.com/samyycX/CS2-PlayerModelChanger/wiki/Meshgroup-Configuration)
