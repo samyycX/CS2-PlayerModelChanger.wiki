@@ -5,7 +5,6 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
 {
   "Models": { // See Models Configuration Wiki for this part
    },
-  "MenuType": "centerhtml",
   "StorageType": "sqlite",
   "MySQL_IP": "",
   "MySQL_Port": "",
@@ -35,13 +34,6 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
 ## Configs
 ### Models
 See Models Configuration Wiki
-
-### `MenuType`
-- Value: `"chat"` or `"centerhtml"` or `"wasd"`
-- Default: `"centerhtml"`
-- Decide the type of menu.
-> [!IMPORTANT]
-> `wasd` menu needs [WASDMenuAPI](https://github.com/Interesting-exe/WASDMenuAPI) installed
 
 ### `StorageType`
 - Value: `"sqlite"` or `"mysql"`
