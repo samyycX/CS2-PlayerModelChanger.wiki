@@ -13,8 +13,8 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
   "MySQL_Database": "",
   "MySQL_Table": "playermodelchanger",
   "ModelForBots": {
-    "CT": "model_index",
-    "T": "model_index"
+    "CT": "@random", // for all random models
+    "T": ["model_index1", "model_index2"] // for specific random multiple model
   },
   "ModelChangeCooldownSecond": 0,
   "Inspection": {
@@ -70,9 +70,9 @@ Two configuration:
 - Structure:
   ```
   "ModelForBots": {
-    "CT": "model_index", // for ct bots
-    "T": "model_index" // for t bots
-  }
+    "CT": "@random", // for all random models
+    "T": ["model_index1", "model_index2"] // for specific random multiple model
+  },
   ```
 - Set the models for bots. `model_index` is from `Models` configuration.
 
