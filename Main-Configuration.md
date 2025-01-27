@@ -61,10 +61,10 @@ Two configuration:
 
 **NOTICE: Only works if instant change is enabled.**
 
-## `BasicPermission`
+### `BasicPermission`
 The minimal permission requirement for player to change their model or open the menu. Should be a permission flag or a group.
 
-## `DisableDefaultModelLeg`
+### `DisableDefaultModelLeg`
 Control whether vanilla models have model or not.
 
 ### `DisableInstantChange`
