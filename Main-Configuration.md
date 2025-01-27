@@ -21,6 +21,8 @@ This page is for the configs in `PlayerModelChanger.json`. **(Except [Models](ht
     "Enable": true,
     "Mode": "rotation"
   },
+  "BasicPermission": "",
+  "DisableDefaultModelLeg": false,
   "DisableInstantChange": false,
   "DisablePrecache": false,
   "DisableRandomModel": false, 
@@ -58,6 +60,12 @@ Two configuration:
 - `Mode`: `"rotation"` or `"thirdperson"`. Default: `"rotation"`
 
 **NOTICE: Only works if instant change is enabled.**
+
+## `BasicPermission`
+The minimal permission requirement for player to change their model or open the menu. Should be a permission flag or a group.
+
+## `DisableDefaultModelLeg`
+Control whether vanilla models have model or not.
 
 ### `DisableInstantChange`
 - Value: `true` or `false`
